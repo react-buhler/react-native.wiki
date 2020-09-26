@@ -1,10 +1,10 @@
 <details>
 <summary> Cascading Style Sheet (CSS) </summary>
 
-* [Embeded into the code]()
+* [Embedded into JS the code]('../css/css_embedded.md')
 
-* [In exterrnal file]()
+* [In exterrnal file]('../css/css_external.md')
 
-* [External files structure]()
+* [External files structure]('css_external_structure.md')
 
 </details>

@@ -1,10 +1,10 @@
 <details>
 <summary> Cascading Style Sheet (CSS) </summary>
 
-* [Embedded into JS the code](css/css_embedded.md)
+* [Embedded into JS the code](https://github.com/react-buhler/react-native/wiki/css_embedded)
 
-* [In exterrnal file](/css/css_external.md)
+* [In exterrnal file](https://github.com/react-buhler/react-native/wiki/css_external)
 
-* [External files structure](./css_external_structure.md)
+* [External files structure](https://github.com/react-buhler/react-native/wiki/css_external_structure)
 
 </details>
